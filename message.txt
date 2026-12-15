@@ -1,1 +1,1 @@
-Feature branch line
+Main branch conflict line
